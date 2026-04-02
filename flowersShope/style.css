@@ -1,0 +1,211 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif
+    
+}
+
+h1,
+h3,
+h5 {
+    font-family: "Noto Serif", serif;
+}
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.navparent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navparent ul {
+    display: flex;
+}
+
+.navparent ul li {
+    list-style: none;
+    padding-right: 20px;
+}
+
+.navparent ul li a {
+    text-decoration: none;
+    color: #8987A1;
+}
+
+.navparent ul li a:hover {
+    color: black;
+    font-size: bold;
+
+}
+
+.banner {
+    padding-top: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.intru {
+    text-align: center;
+    padding-top: 100px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 30px;
+    padding-top: 50px;
+}
+
+.card {
+    text-align: center;
+}
+
+.card button {
+    width: 100%;
+    padding: 10px;
+    background-color: #E95A08;
+    color: white;
+    border: none;
+
+}
+
+.loverPart {
+
+    margin-top: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.images {
+    position: relative;
+}
+
+.badge {
+    position: absolute;
+    top: -25%;
+    right: -25%;
+    animation: spin 6s linear infinite;
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.deals {
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 100px;
+
+}
+
+.dealsDemo {
+    justify-content: space-between;
+    display: flex;
+    gap: 20px;
+}
+
+.dealLeft {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 20px;
+}
+.leftTEXTIMG{
+     position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+.dealLeftTEXT{
+    position: absolute;
+}
+.dealRight {
+    flex: 2;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.dealLeft img,
+.dealRight img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 20px;
+}
+.dealRightTEXT{
+    position: absolute;
+}
+.dealLeftTEXT a,
+.dealRightTEXT a{
+    color: white;
+}
+
+.emailSubscribe {
+    margin-top: 100px;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    background-image: url(images/image\ 5.png);
+    height: 540px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#InputEmail {
+    padding: 8px 100px;
+
+}
+
+.footersection {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.pages {
+    display: flex;
+
+}
+
+.pages ul {
+    list-style: none;
+    padding-right: 20px;
+
+}
+
+.pages ul li {
+    padding-bottom: 10px;
+
+}
+
+.pages ul a {
+    text-decoration: none;
+    color: #000;
+}
+
+.icons i {
+    font-size: 50px;
+}
